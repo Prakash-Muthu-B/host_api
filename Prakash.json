@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "id": "prakash.balu",
+    "firstName": "Prakash",
+    "lastName": "Balu",
+    "email": "prakash.balu@example.com",
+    "displayName": "Prakash Balu",
+    "department": "Information Technology",
+    "title": "Identity Governance Analyst",
+    "location": "Mumbai, India",
+    "manager": {
+      "id": "john.doe",
+      "email": "john.doe@example.com",
+      "displayName": "John Doe"
+    },
+    "status": "active",
+    "joinDate": "2022-04-15",
+    "distinguishedName": "CN=Prakash Balu,OU=IT,OU=Users,DC=example,DC=com",
+    "sourceAccounts": [
+      {
+        "sourceName": "Active Directory",
+        "accountId": "pbalu",
+        "attributes": {
+          "sAMAccountName": "pbalu",
+          "mail": "prakash.balu@example.com",
+          "manager.dn": "CN=John Doe,OU=IT,OU=Users,DC=example,DC=com"
+        }
+      }
+    ],
+    "entitlements": [
+      "AD-Group-IT-Admin",
+      "App-Salesforce-ReadOnly"
+    ]
+  }
+}
