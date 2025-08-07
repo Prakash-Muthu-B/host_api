@@ -1,0 +1,7 @@
+{
+  "firstname":"$plan.firstname",
+  "lastname":"$plan.lastname",
+  "username": "$plan.username$",
+  "email": "$plan.email$",
+  "password": "$plan.password$"
+}
