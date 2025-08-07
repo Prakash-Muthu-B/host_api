@@ -1,0 +1,8 @@
+{
+  "id": "12345",
+  "firstName":"John",
+  "lastName":"Snow",
+  "username": "john.Snow",
+  "email": "john.snow@example.com",
+  "status": "created"
+}
